@@ -13,3 +13,32 @@ body {
     color-scheme: dark;
   }
 }
+
+.autocomplete {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+}
+
+.search {
+  margin-top: 25px;
+  width: 500px;
+
+}
+
+label {
+  font-weight: bold;
+}
+
+input {
+  border: 1px solid gray;
+  border-radius: 3px;
+  padding: 5px 10px;
+  width: 100%;
+}
+
+.active {
+  border: 1px solid gray;
+}
